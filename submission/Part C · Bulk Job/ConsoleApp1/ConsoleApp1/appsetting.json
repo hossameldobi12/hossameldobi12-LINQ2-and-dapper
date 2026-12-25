@@ -1,0 +1,7 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=.;Database=LmsDev;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Application Name=Lms.Dapper;"
+
+  }
+
+}
